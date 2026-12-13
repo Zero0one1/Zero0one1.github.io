@@ -4,7 +4,7 @@ layout: homepage
 
 <p class="jump-menu"><a href="#news">News</a> · <a href="#publications">Publications</a> · <a href="#portfolio">Portfolio</a> · <a href="#experience">Experience</a> · <a href="#teaching">Teaching</a> · <a href="#service">Service</a></p>
 
-I am a Ph.D. student in Computer Science at the National University of Singapore (NUS), where I am fortunate to be advised by [Prateek Saxena](https://www.comp.nus.edu.sg/~prateeks/) in the [KISP Lab](https://kisp-nus.github.io/).
+👋 Hi, I'm Ruishi, a Ph.D. student in Computer Science at the National University of Singapore (NUS), where I am fortunate to be advised by [Prateek Saxena](https://www.comp.nus.edu.sg/~prateeks/) in the [KISP Lab](https://kisp-nus.github.io/).
 
 I work toward **building and verifying secure software**.
 My Ph.D. work focuses on **trustworthy translation of C to safe Rust with LLM agents**, making the translations correct and secure ([NDSS'27](#ndss27), [ACToR](https://arxiv.org/abs/2510.03879), [NDSS'25](https://www.ndss-symposium.org/wp-content/uploads/2025-1407-paper.pdf)).
