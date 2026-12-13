@@ -1,0 +1,46 @@
+// Customizations on top of Minimal Light (kept separate so the theme files stay untouched).
+
+.jump-menu {
+  font-size: 0.9em;
+  margin-top: 0;
+}
+
+// BibTeX box under a publication: hidden until its "BibTeX" button is clicked.
+.bibtex {
+  position: relative;
+  margin-top: 6px;
+
+  pre {
+    white-space: pre;
+    overflow-x: auto;
+    font-size: 12px;
+    line-height: 1.4em;
+    margin: 0;
+    padding: 10px;
+  }
+
+  .bibtex-copy {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+  }
+}
+
+// Publications: fixed-width badge column so all titles line up; badge aligned with the title.
+.pub-row {
+  align-items: flex-start;
+}
+
+.publications ol.bibliography li .abbr.no-teaser {
+  flex: 0 0 110px;
+  box-sizing: border-box;
+  padding-top: 3px;
+}
+
+// Larger photo on desktop (the theme's 45% of the sidebar is small).
+// Tablets and phones keep the theme's own sizes, which the owner likes.
+@media screen and (min-width: 961px) {
+  .image.avatar img {
+    width: 62%;
+  }
+}

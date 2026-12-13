@@ -1,0 +1,52 @@
+<h2 id="publications" class="publications-heading">Publications</h2>
+
+<div class="publications">
+<ol class="bibliography">
+
+{% for link in site.data.publications.main %}
+
+<li{% if link.id %} id="{{ link.id }}"{% endif %}>
+<div class="pub-row">
+  <div class="col-sm-3 abbr{% unless link.image %} no-teaser{% endunless %}">
+    {% if link.image %}
+    <img src="{{ link.image | relative_url }}" class="teaser img-fluid z-depth-1" alt="{{ link.title | strip_html | escape }}" loading="lazy">
+    {% endif %}
+    {% if link.conference_short %}
+    <abbr class="badge{% unless link.image %} badge-static{% endunless %}">{{ link.conference_short }}</abbr>
+    {% endif %}
+  </div>
+  <div class="col-sm-9">
+    <div class="title">{% if link.pdf %}<a href="{{ link.pdf | relative_url }}">{{ link.title }}</a>{% else %}{{ link.title }}{% endif %}</div>
+    <div class="author">{{ link.authors }}</div>
+    <div class="periodical"><em>{{ link.conference }}</em></div>
+    <div class="links">
+      {% if link.pdf %}
+      <a href="{{ link.pdf | relative_url }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">Paper</a>
+      {% endif %}
+      {% if link.code %}
+      <a href="{{ link.code }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">Code</a>
+      {% endif %}
+      {% if link.benchmark %}
+      <a href="{{ link.benchmark }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">Benchmark</a>
+      {% endif %}
+      {% if link.bibtex %}
+      <a href="#" class="btn btn-sm z-depth-0 bibtex-toggle" role="button" data-target="bib-{{ forloop.index }}">BibTeX</a>
+      {% endif %}
+      {% if link.notes %}
+      <strong><i class="notes">{{ link.notes }}</i></strong>
+      {% endif %}
+    </div>
+    {% if link.bibtex %}
+    <div class="bibtex hidden" id="bib-{{ forloop.index }}">
+      <a href="#" class="btn btn-sm z-depth-0 bibtex-copy" role="button" data-target="bib-{{ forloop.index }}">Copy</a>
+      <pre>{{ link.bibtex | strip | escape }}</pre>
+    </div>
+    {% endif %}
+  </div>
+</div>
+</li>
+
+{% endfor %}
+
+</ol>
+</div>

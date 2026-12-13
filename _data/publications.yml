@@ -1,0 +1,120 @@
+# Publications, newest first. Must match the CV (sections/papers.tex in the CV repo).
+# BibTeX: from the DOI/arXiv records where they exist; NDSS 2027 is hand-written until its DOI is out.
+main:
+
+  - id: ndss27
+    title: "Safe But Not Secure: Beware of Vulnerable Translations of Unsafe C to Safe Rust"
+    authors: Tianyu Li, <strong>Ruishi Li</strong>, Bo Wang, Umang Mathur, Prateek Saxena
+    conference_short: NDSS'27
+    conference: Network and Distributed System Security Symposium <strong>(NDSS)</strong>, 2027 (to appear).
+    bibtex: |
+      @inproceedings{li2027safe,
+        title     = {Safe But Not Secure: Beware of Vulnerable Translations of Unsafe C to Safe Rust},
+        author    = {Li, Tianyu and Li, Ruishi and Wang, Bo and Mathur, Umang and Saxena, Prateek},
+        booktitle = {Network and Distributed System Security Symposium (NDSS)},
+        year      = {2027}
+      }
+
+  - id: actor
+    title: Adversarial Agent Collaboration for C to Rust Translation
+    authors: Tianyu Li, <strong>Ruishi Li</strong>, Bo Wang, Brandon Paulsen, Umang Mathur, Prateek Saxena
+    conference_short: PAgE'27
+    conference: <strong>PAgE @ POPL 2027</strong> (workshop, to appear).
+    pdf: https://arxiv.org/abs/2510.03879
+    code: https://github.com/kisp-nus/ACToR
+    bibtex: |
+      @misc{li2025actor,
+        title         = {Adversarial Agent Collaboration for Correctness Improvements of C to Safe Rust Translation},
+        author        = {Li, Tianyu and Li, Ruishi and Wang, Bo and Paulsen, Brandon and Mathur, Umang and Saxena, Prateek},
+        year          = {2025},
+        eprint        = {2510.03879},
+        archivePrefix = {arXiv},
+        primaryClass  = {cs.SE},
+        url           = {https://arxiv.org/abs/2510.03879}
+      }
+
+  - id: pldi25
+    title: Program Skeletons for Automated Program Translation
+    authors: Bo Wang*, Tianyu Li*, <strong>Ruishi Li</strong>, Umang Mathur, Prateek Saxena
+    conference_short: PLDI'25
+    conference: ACM SIGPLAN Conference on Programming Language Design and Implementation <strong>(PLDI)</strong>, 2025.
+    pdf: https://dl.acm.org/doi/10.1145/3729287
+    code: https://github.com/lty12b9b0a1/SKEL
+    bibtex: |
+      @article{wang2025skeletons,
+        title   = {Program Skeletons for Automated Program Translation},
+        author  = {Wang, Bo and Li, Tianyu and Li, Ruishi and Mathur, Umang and Saxena, Prateek},
+        journal = {Proceedings of the ACM on Programming Languages},
+        volume  = {9},
+        number  = {PLDI},
+        pages   = {920--944},
+        year    = {2025},
+        doi     = {10.1145/3729287}
+      }
+
+  - id: ndss25
+    title: "Translating C To Rust: Lessons from a User Study"
+    authors: <strong>Ruishi Li*</strong>, Bo Wang*, Tianyu Li, Prateek Saxena, Ashish Kundu
+    conference_short: NDSS'25
+    conference: Network and Distributed System Security Symposium <strong>(NDSS)</strong>, 2025.
+    pdf: https://www.ndss-symposium.org/wp-content/uploads/2025-1407-paper.pdf
+    benchmark: https://github.com/Zero0one1/c2rs-userstudy-benchmark
+    bibtex: |
+      @inproceedings{li2025translating,
+        title     = {Translating C To Rust: Lessons from a User Study},
+        author    = {Li, Ruishi and Wang, Bo and Li, Tianyu and Saxena, Prateek and Kundu, Ashish},
+        booktitle = {Network and Distributed System Security Symposium (NDSS)},
+        year      = {2025},
+        doi       = {10.14722/ndss.2025.241407}
+      }
+
+  - id: fse23
+    title: "TransMap: Pinpointing Mistakes in Neural Code Translation"
+    authors: Bo Wang, <strong>Ruishi Li</strong>, Mingkai Li, Prateek Saxena
+    conference_short: FSE'23
+    conference: ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering <strong>(ESEC/FSE)</strong>, 2023.
+    pdf: /files/transmap.pdf
+    code: https://github.com/HALOCORE/TransMap
+    bibtex: |
+      @inproceedings{wang2023transmap,
+        title     = {TransMap: Pinpointing Mistakes in Neural Code Translation},
+        author    = {Wang, Bo and Li, Ruishi and Li, Mingkai and Saxena, Prateek},
+        booktitle = {Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)},
+        pages     = {999--1011},
+        year      = {2023},
+        doi       = {10.1145/3611643.3616322}
+      }
+
+  - id: ccs20
+    title: "RTFM! Automatic Assumption Discovery and Verification Derivation from Library Document for API Misuse Detection"
+    authors: Tao Lv, <strong>Ruishi Li</strong>, Yi Yang, Kai Chen, Xiaojing Liao, XiaoFeng Wang, Peiwei Hu, Luyi Xing
+    conference_short: CCS'20
+    conference: ACM SIGSAC Conference on Computer and Communications Security <strong>(CCS)</strong>, 2020.
+    pdf: /files/Advance.pdf
+    code: https://github.com/lvtao-sec/Advance
+    bibtex: |
+      @inproceedings{lv2020rtfm,
+        title     = {RTFM! Automatic Assumption Discovery and Verification Derivation from Library Document for API Misuse Detection},
+        author    = {Lv, Tao and Li, Ruishi and Yang, Yi and Chen, Kai and Liao, Xiaojing and Wang, XiaoFeng and Hu, Peiwei and Xing, Luyi},
+        booktitle = {Proceedings of the 2020 ACM SIGSAC Conference on Computer and Communications Security (CCS)},
+        pages     = {1837--1852},
+        year      = {2020},
+        doi       = {10.1145/3372297.3423360}
+      }
+
+  - id: cybersec22
+    title: "The Inconsistency of Documentation: A Study of Online C Standard Library Documents"
+    authors: <strong>Ruishi Li</strong>, Yunfei Yang, Jinghua Liu, Peiwei Hu, Guozhu Meng
+    conference_short: Cybersec.
+    conference: <strong>Cybersecurity</strong> (journal), vol. 5, 2022.
+    pdf: https://doi.org/10.1186/s42400-022-00118-9
+    bibtex: |
+      @article{li2022inconsistency,
+        title   = {The Inconsistency of Documentation: A Study of Online C Standard Library Documents},
+        author  = {Li, Ruishi and Yang, Yunfei and Liu, Jinghua and Hu, Peiwei and Meng, Guozhu},
+        journal = {Cybersecurity},
+        volume  = {5},
+        number  = {1},
+        year    = {2022},
+        doi     = {10.1186/s42400-022-00118-9}
+      }
