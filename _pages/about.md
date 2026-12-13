@@ -35,7 +35,7 @@ Tianyu Li, **Ruishi Li**, Bo Wang, Umang Mathur, Prateek Saxena <br>
 
 2. **Adversarial Agent Collaboration for C to Rust Translation** <br>
 Tianyu Li, **Ruishi Li**, Bo Wang, Brandon Paulsen, Umang Mathur, Prateek Saxena <br>
-**PAgE @ POPL 2027** (workshop) · [Paper](https://arxiv.org/abs/2510.03879) · [Code](https://github.com/kisp-nus/ACToR)
+**PAgE @ POPL 2027** (workshop, to appear) · [Paper](https://arxiv.org/abs/2510.03879) · [Code](https://github.com/kisp-nus/ACToR)
 
 3. **Program Skeletons for Automated Program Translation** <br>
 Bo Wang\*, Tianyu Li\*, **Ruishi Li**, Umang Mathur, Prateek Saxena <br>
