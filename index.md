@@ -9,9 +9,10 @@ I am a Ph.D. student in Computer Science at the National University of Singapore
 I work toward **building and verifying secure software**.
 My Ph.D. work focuses on **trustworthy translation of C to safe Rust with LLM agents**, making the translations correct and secure ([NDSS'27](#ndss27), [ACToR](https://arxiv.org/abs/2510.03879), [NDSS'25](https://www.ndss-symposium.org/wp-content/uploads/2025-1407-paper.pdf)).
 I am now extending this to **program verification**.
-Earlier, I worked on making Python-to-JavaScript translation correct ([PLDI'25](https://dl.acm.org/doi/10.1145/3729287), [FSE'23](/files/transmap.pdf)) and on automated vulnerability discovery ([CCS'20](/files/Advance.pdf)).
+Earlier, I worked on making Python-to-JavaScript translation correct ([PLDI'25](https://dl.acm.org/doi/10.1145/3729287), [FSE'23](https://dl.acm.org/doi/10.1145/3611643.3616322)) and on automated vulnerability discovery ([CCS'20](https://dl.acm.org/doi/10.1145/3372297.3423360)).
 
 **I am on the job market** (Ph.D. expected Jun 2027) for research and engineering roles. 📄 [CV](/files/CV_Ruishi_Li.pdf)
+{: .callout}
 
 Before NUS, I received my M.S. from the University of Chinese Academy of Sciences, advised by [Kai Chen](https://kaichen.org/), and my B.E. from Wuhan University.
 

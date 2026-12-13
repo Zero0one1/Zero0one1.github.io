@@ -4,9 +4,9 @@
 $dark-mode: true !default;
 
 // Light mode
-$color-text: #595959;
+$color-text: #333;   // theme default #595959 (too light)
 $color-heading: #043361;
-$color-strong: #222;
+$color-strong: #000;  // theme default #222
 $color-link: #39c;
 $color-link-hover: #069;
 $color-border: #e5e5e5;

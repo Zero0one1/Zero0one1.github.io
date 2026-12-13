@@ -44,3 +44,29 @@
     width: 62%;
   }
 }
+
+// Bold stands out more (theme default weight 500 is close to regular text).
+strong {
+  font-weight: 600;
+}
+
+// Callout: the job-market line, the one call to action on the page.
+.callout {
+  border-left: 3px solid $color-heading;
+  background: #f3f6fa;
+  padding: 8px 12px;
+
+  @include dark {
+    border-left-color: $dark-accent;
+    background: rgba(255, 255, 255, 0.06);
+  }
+}
+
+// Darker body text: the theme's font.css hard-codes #595959.
+body {
+  color: $color-text;
+
+  @include dark {
+    color: $dark-text;
+  }
+}

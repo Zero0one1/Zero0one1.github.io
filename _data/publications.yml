@@ -73,7 +73,7 @@ main:
     authors: Bo Wang, <strong>Ruishi Li</strong>, Mingkai Li, Prateek Saxena
     conference_short: FSE'23
     conference: ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering <strong>(ESEC/FSE)</strong>, 2023.
-    pdf: /files/transmap.pdf
+    pdf: https://dl.acm.org/doi/10.1145/3611643.3616322
     code: https://github.com/HALOCORE/TransMap
     bibtex: |
       @inproceedings{wang2023transmap,
@@ -90,7 +90,7 @@ main:
     authors: Tao Lv, <strong>Ruishi Li</strong>, Yi Yang, Kai Chen, Xiaojing Liao, XiaoFeng Wang, Peiwei Hu, Luyi Xing
     conference_short: CCS'20
     conference: ACM SIGSAC Conference on Computer and Communications Security <strong>(CCS)</strong>, 2020.
-    pdf: /files/Advance.pdf
+    pdf: https://dl.acm.org/doi/10.1145/3372297.3423360
     code: https://github.com/lvtao-sec/Advance
     bibtex: |
       @inproceedings{lv2020rtfm,
