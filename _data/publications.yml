@@ -16,10 +16,10 @@ main:
     pdf: https://arxiv.org/abs/2510.03879
     code: https://github.com/kisp-nus/ACToR
     bibtex: |
-      @misc{li2025actor,
+      @misc{li2026actor,
         title         = {Adversarial Agent Collaboration for Correctness Improvements of C to Safe Rust Translation},
         author        = {Li, Tianyu and Li, Ruishi and Wang, Bo and Paulsen, Brandon and Mathur, Umang and Saxena, Prateek},
-        year          = {2025},
+        year          = {2026},
         eprint        = {2510.03879},
         archivePrefix = {arXiv},
         primaryClass  = {cs.SE},
