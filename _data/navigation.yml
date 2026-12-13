@@ -12,11 +12,11 @@ main:
   # - title: "Portfolio"
   #   url: /portfolio/
         
-  - title: "Blog Posts"
-    url: /year-archive/
+  - title: "Portfolio"
+    url: /portfolio/
     
-  # - title: "CV"
-  #   url: /files/CV_Ruishi_Li.pdf
+  - title: "CV"
+    url: /files/CV_Ruishi_Li.pdf
     
   # - title: "Misc"
   #   url: /misc/

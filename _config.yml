@@ -7,10 +7,10 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Ruishi Li / 李蕊诗"
+title                    : "Ruishi Li"
 title_separator          : "-"
 name                     : &name "Ruishi Li"
-description              : &description "A Ph.D. student."
+description              : &description "Ph.D. student at NUS working on C-to-Rust translation, verification, and software security."
 url                      : https://Zero0one1.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Zero0one1/Zero0one1.github.io"
@@ -73,7 +73,7 @@ social:
 
 # Analytics
 analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
+  provider               :  false # false (default), "google", "google-universal", "custom"
   google:
     tracking_id          :
 
@@ -82,12 +82,12 @@ analytics:
 author:
   name             : "Ruishi Li"
   avatar           : "bio-ruishi.png"
-  bio              : "A Ph.D. student in the School of Computing (SoC) at the National University of Singapore (NUS).     Location: COM3-02-18, SoC, NUS, Singapore 119391"
+  bio              : "Ph.D. student at NUS · C-to-Rust translation, verification, AI for code"
   location         : # "COM3-02-18, SoC, NUS, \n Singapore 119391" # School of Computing, NUS, Singapore 
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=p7aKmMwAAAAJ&hl=en"
-  email            : "liruishi@comp.nus.edu.sg"
+  email            : "liruishi@u.nus.edu"
   researchgate     : #"https://www.researchgate.net/profile/Ruishi-Li"
   uri              :
   bitbucket        :
