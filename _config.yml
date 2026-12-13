@@ -83,7 +83,7 @@ author:
   name             : "Ruishi Li"
   avatar           : "bio-ruishi.png"
   bio              : "Ph.D. student at NUS · C-to-Rust translation, verification, AI for code"
-  location         : # "COM3-02-18, SoC, NUS, \n Singapore 119391" # School of Computing, NUS, Singapore 
+  location         :
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=p7aKmMwAAAAJ&hl=en"
