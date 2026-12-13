@@ -49,4 +49,4 @@ Teaching Assistant, **CS3235 Computer Security**, NUS (instructor: Prateek Saxen
 
 ## Outside research
 
-I enjoy swimming, squash, and pilates.
+I enjoy swimming 🏊, squash 🎾, and pilates 🧘.

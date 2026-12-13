@@ -1,5 +1,5 @@
 # Publications, newest first. Must match the CV (sections/papers.tex in the CV repo).
-# BibTeX: from the DOI/arXiv records where they exist; NDSS 2027 is hand-written until its DOI is out.
+# BibTeX: from the DOI/arXiv records (reformatted). Add NDSS 2027's once its official record is out.
 main:
 
   - id: ndss27
@@ -7,13 +7,6 @@ main:
     authors: Tianyu Li, <strong>Ruishi Li</strong>, Bo Wang, Umang Mathur, Prateek Saxena
     conference_short: NDSS'27
     conference: Network and Distributed System Security Symposium <strong>(NDSS)</strong>, 2027 (to appear).
-    bibtex: |
-      @inproceedings{li2027safe,
-        title     = {Safe But Not Secure: Beware of Vulnerable Translations of Unsafe C to Safe Rust},
-        author    = {Li, Tianyu and Li, Ruishi and Wang, Bo and Mathur, Umang and Saxena, Prateek},
-        booktitle = {Network and Distributed System Security Symposium (NDSS)},
-        year      = {2027}
-      }
 
   - id: actor
     title: Adversarial Agent Collaboration for C to Rust Translation
