@@ -19,9 +19,8 @@ Before NUS, I received my M.S. from the University of Chinese Academy of Science
 ## News
 
 - **2026 Dec** – *Safe But Not Secure* accepted to **NDSS 2027**.
-- **2026 Dec** – *ACToR* accepted to the **PAgE @ POPL 2027** workshop.
+- **2026 Dec** – [*ACToR*](https://github.com/kisp-nus/ACToR), our **adversarial multi-agent** C-to-Rust translator (>90% test pass rate on real-world C utilities), accepted to the **PAgE @ POPL 2027** workshop.
 - **2026 Jun–Sep** – Software Engineering Intern (PhD) at **Uber**, Amsterdam.
-- **2025 Dec** – Released [*ACToR*](https://github.com/kisp-nus/ACToR), an **adversarial multi-agent system** that translates real-world C utilities to Rust with >90% test pass rate.
 
 {% include publications.html %}
 
