@@ -19,6 +19,7 @@ Before NUS, I received my M.S. from the University of Chinese Academy of Science
 
 ## News
 
+- **2026 Dec** – Released a tutorial, [*C to Verified Rust*](https://edu.kisp-lab.org/c-to-verified-rust/): memory bugs that stay exploitable after translation to safe Rust, and how Verus proofs rule them out.
 - **2026 Dec** – *Safe But Not Secure* accepted to **NDSS 2027**.
 - **2026 Dec** – [*ACToR*](https://github.com/kisp-nus/ACToR), our **adversarial multi-agent** C-to-Rust translator (>90% test pass rate on real-world C utilities), accepted to the **PAgE @ POPL 2027** workshop.
 - **2026 Jun–Sep** – Software Engineering Intern (PhD) at **Uber**, Amsterdam.
@@ -27,7 +28,8 @@ Before NUS, I received my M.S. from the University of Chinese Academy of Science
 
 ## Portfolio
 
-- **2025 Nov** – **Long-horizon agent translation**: agents porting CUDD, a 71 KLoC C library, to Rust (ongoing; 8 KLoC so far).
+- **2026 Dec** – **C to verified Rust** (tutorial): a Heartbleed-style over-read and a temporal memory bug, translated to safe Rust, become memory-safe yet stay exploitable; Verus specifications and proofs rule them out. [Tutorial](https://edu.kisp-lab.org/c-to-verified-rust/) · [Code](https://github.com/Zero0one1/c-to-verified-rust-tutorial)
+- **2025 Nov – now** – **CUDD in safe Rust**: agents port CUDD (71 KLoC C) to safe Rust; all 468 APIs differential-tested in lockstep against C; agent-driven formal verification in progress. [Code](https://github.com/Zero0one1/cudd-rust)
 - **2024 Jul** – **Borrow checking for C**: an intermediate language that enables Rust-style borrow checking on C code.
 - **2023 Dec** – **Fuzzing Rust FFI crates** (course project): detected 5 of 10 known unsoundness bugs and found 1 new one.
 - **2023 Aug** – **Sound C/Rust FFI bridge**: an FFI layer for mixed C/Rust programs that guards the soundness of safe Rust.
